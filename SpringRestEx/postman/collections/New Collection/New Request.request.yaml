@@ -1,0 +1,19 @@
+$kind: http-request
+url: http://localhost:8080/stu/
+method: POST
+body:
+  type: json
+  content: "[\r
+
+    \    {\r
+
+    \        \"course\": \"PGCPAC\",\r
+
+    \        \"name\": \"SK\",\r
+
+    \        \"studentId\": 101\r
+
+    \    }\r
+
+    ]"
+order: 1000
